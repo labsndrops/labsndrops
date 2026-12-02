@@ -29,17 +29,17 @@ We don't chase trends. We build for the long haul — privacy-first, local-first
 
 ## 🚀 What We've Built
 
-### ❤️ [Heartbeats Memories](https://labsndrops.dev/apps/heartbeats/)
+### ❤️ [Heartbeats Memories](https://labsndrops.dev/hbm/)
 > *Because every moment deserves to be remembered — not stored.*
 
-A desktop & mobile app that transforms your photos, music, and dates into living countdowns. Birthdays, anniversaries, milestones — Heartbeats turns time into something you can feel.
+A native Android™, Web (PWA), and Linux Mint app that transforms your photos, music, and dates into living countdowns. Birthdays, anniversaries, milestones — Heartbeats turns time into something you can feel.
 
 - 🔒 **Privacy by design** — Your memories never leave your device
 - 📸 **Photo + Music + Countdown** — A sensory experience, not just a calendar
-- 💻 **Cross-platform** — Web, Desktop (Tauri), and Mobile-ready
-- 🌐 **Open source core** — Inspect it, fork it, make it yours
+- 📱 **Cross-platform** — Android™ (Wallpaper, Floating App & Widget), Web (PWA), and Linux Mint
+- 🌐 **Open-source tools** — Inspect, fork, and verify our [Open Drops](https://labsndrops.dev/open-drops/)
 
-**[→ Try it now](https://labsndrops.dev/apps/heartbeats/)**
+**[→ Try it now](https://labsndrops.dev/hbm/)**
 
 ---
 
@@ -66,11 +66,10 @@ The official home of Labs & Drops — interactive demos, technical writing, and 
 ┌─────────────────┬──────────────────────────────────────────┐
 │ Layer           │ Technologies                              │
 ├─────────────────┼──────────────────────────────────────────┤
-│ Frontend        │ Vanilla JS, PWA, Tauri (Rust)            │
-│ Mobile          │ Swift (iOS Widgets), React Native (WIP)  │
-│ Backend         │ Google Apps Script, Cloudflare Workers   │
-│ Automation      │ n8n, GitHub Actions, Bash                │
-│ Infrastructure  │ Docker, GitHub Pages, Cloudflare         │
+│ Frontend        │ Vanilla JS, PWA, Android™ (Kotlin), Linux  │
+│ Backend         │ Cloudflare Workers & Cloudflare D1         │
+│ Automation      │ n8n, GitHub Actions, Bash                  │
+│ Infrastructure  │ Docker, Cloudflare Pages, Cloudflare       │
 │ Security        │ CSP, DOMPurify, Zero-Third-Party         │
 └─────────────────┴──────────────────────────────────────────┘
 ```
